@@ -1,0 +1,12 @@
+import DimTor.Grp.pTor.OrderWitness
+import DimTor.Grp.pTor.IntegralDescent
+import DimTor.Grp.pTor.Presentation
+import DimTor.Grp.pTor.TopDegree
+import DimTor.Grp.pTor.PalindromicWords
+import DimTor.Grp.pTor.BinomialDivisibility
+import DimTor.Grp.pTor.SeedCharacter
+import DimTor.Grp.pTor.SeedDimension
+import DimTor.Grp.pTor.WordLogarithm
+import DimTor.Grp.pTor.SeedCharacterLift
+import DimTor.Grp.pTor.PresentationWeights
+import DimTor.Grp.pTor.Theorem
