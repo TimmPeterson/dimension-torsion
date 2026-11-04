@@ -1,4 +1,4 @@
-# DimTor
+# Dimension torsion
 
 Lean 4 / Mathlib proofs of three results about integral dimension factors:
 
