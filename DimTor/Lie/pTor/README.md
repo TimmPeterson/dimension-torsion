@@ -6,8 +6,9 @@ For every prime `p`, some Lie ring has an element of additive order `p` in
 Mathlib's `LieRing` and `addOrderOf`, together with the dimension-factor
 definition in `../Definitions.lean`; it has no extra hypotheses.
 
-The references are `ref/Lie/pTor/derived_embed_dim.pdf`, especially Sections 7 and 8,
-and `ref/Lie/pTor/p_tor_in_Kp2.pdf`. The construction below uses their finite abelian
+The references are [Derived marked Lie–tensor defects](../../../paper/Lie/pTor/pTor-Lie.pdf),
+especially Sections 7 and 8, and [Prime torsion from abelian pairs](../../../paper/Lie/pTor/p_tor_in_Kp2.pdf).
+The construction below uses their finite abelian
 presentation and detecting character. It avoids the general derived-functor
 realization, and replaces the prime comparison with an explicit polynomial lift.
 Lean verifies the integral universal lift, the rank-three seed, explicit root

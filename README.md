@@ -17,7 +17,7 @@ DimTor/
   Lie/nTor/              Arbitrary finite-order theorem
   Grp/Definitions.lean   Group dimension subgroups and factors
   Grp/pTor/              Prime-order theorem
-ref/                    Source texts
+paper/                  Source texts
 scripts/                Verification tools
 ```
 

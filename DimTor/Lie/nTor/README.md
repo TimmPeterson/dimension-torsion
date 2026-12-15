@@ -6,7 +6,7 @@ of additive order exactly `n` in `dimensionFactor ℤ L m`. The positivity condi
 is intentional: Mathlib uses additive order zero for infinite-order elements.
 All dimension subrings and factors are those in `../Definitions.lean`.
 
-The reference is `ref/Lie/nTor/nTor.pdf`, especially Sections 1, 2, 3, and 6.
+The proof uses Sections 1, 2, 3, and 6 of [the paper](../../../paper/Lie/nTor/nTor-Lie.pdf).
 The proof uses its universal Dynkin relation, tuple encoding, and separating
 costs. An integral derivation model supplies the chain realization. A coefficient
 character proves the required nonvanishing without a PBW theorem or a freeness

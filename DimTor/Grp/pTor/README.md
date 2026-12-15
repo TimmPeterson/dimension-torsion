@@ -13,7 +13,7 @@ augmentation kernel, subgroup kernel, lower central series, and quotient group.
 Mathlib indexes the lower central series from zero: its term `p + 1` is
 the usual `γ_(p+2)`.
 
-The proof follows the transfer construction in `ref/Grp/pTor/pTor.pdf`, with
+The proof follows the transfer construction in [the paper](../../../paper/Grp/pTor/pTor-Grp.pdf), with
 the following choices. Only the stated existence theorem is required; the
 construction does not assert that the resulting group is finite or finitely
 generated.
